@@ -3,17 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="Editor/bootstrap.bundle.js">
+    <script src="Editor/bootstrap.bundle.js"></script>
     <link rel="stylesheet" href="Editor/bootstrap.css">
     <title>Tutkinnonosat</title>
 </head>
+<style>
+    p, h1, h2, h3, ol, ul, li {
+        text-shadow : 2px 2px 4px black;
+    }
+</style>
 <body>
-    <nav>
-        <button onclick="location.href='index.html'">Etusivu</button>
-        <button onclick="location.href='page_2.html'">Kriteerit</button>
-        <button onclick="location.href='page_3.html'">Osaamisen arviointi</button>
-        <button onclick="location.href='page_4.html'">Tutkinnon muodostuminen</button>
-    </nav>
+<div class="collapse" id="navbarToggleExternalContent" data-bs-theme="dark">
+  <div class="bg-dark p-2">
+    <a style="text-shadow: 0px 0px 16px cyan; color: white; text-decoration: none;" href="index.html">Etusivu</a>
+    <a style="text-shadow: 0px 0px 16px cyan; color: white; text-decoration: none;" href="page_2.html">Kriteerit</a>
+    <a style="text-shadow: 0px 0px 16px cyan; color: white; text-decoration: none;" href="page_3.html">Osaamisen arviointi</a>
+    <a style="text-shadow: 0px 0px 16px cyan; color: white; text-decoration: none;" href="page_4.html">Tutkinnon muodostuminen</a>
+    <a style="text-shadow: 0px 0px 0px none; color: grey; text-decoration: none;">Tutkinnonosat</a>
+  </div>
+</div>
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </div>
+</nav>
     <h1 class="border-bottom border-primary border-1">Tutkinnonosat</h1>
     <h2 class="border-bottom border-primary border-1">Tieto- ja viestintätekniikan perustehtävät, 25 osp</h2>
     <p class="code">Koodi: 106413 Järjestysnumero: 1</p>

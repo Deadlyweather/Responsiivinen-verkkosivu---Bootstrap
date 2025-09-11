@@ -3,14 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="Editor/bootstrap.bundle.js">
+    <script src="Editor/bootstrap.bundle.js"></script>
     <link rel="stylesheet" href="Editor/bootstrap.css">
     <title>Etusivu</title>
 </head>
-<button onclick="location.href='page_2.html'">Kriteerit</button>
-<button onclick="location.href='page_3.html'">Osaamisen arviointi</button>
-<button onclick="location.href='page_4.html'">Tutkinnon muodostuminen</button>
-<button onclick="location.href='page_5.html'">Tutkinnonosat</button>
+<style>
+    p, h1 {
+        text-shadow : 2px 2px 4px black;
+    }
+</style>
+<div class="collapse" id="navbarToggleExternalContent" data-bs-theme="dark">
+  <div class="bg-dark p-2">
+    <a style="text-shadow: 0px 0px 0px none; color: grey; text-decoration: none;">Etusivu</a>
+    <a style="text-shadow: 0px 0px 16px cyan; color: white; text-decoration: none;" href="page_2.html">Kriteerit</a>
+    <a style="text-shadow: 0px 0px 16px cyan; color: white; text-decoration: none;" href="page_3.html">Osaamisen arviointi</a>
+    <a style="text-shadow: 0px 0px 16px cyan; color: white; text-decoration: none;" href="page_4.html">Tutkinnon muodostuminen</a>
+    <a style="text-shadow: 0px 0px 16px cyan; color: white; text-decoration: none;" href="page_5.html">Tutkinnonosat</a>
+  </div>
+</div>
+<nav class="navbar navbar-dark bg-dark">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </div>
+</nav>
     <h1 class="border-bottom border-primary border-1">Tutkinnon suorittaneen osaaminen</h1>
     <p>Tieto- ja viestintätekniikan perustutkinnon suorittaneella on tieto- ja viestintätekniikan tehtävissä edellytetty ammattitaito, ja hän osaa toimia yhteistyökykyisesti tieto- ja viestintäteknisessä ympäristössä. Tutkinnon suorittanut osaa käyttää alan sanastoa, selvittää asiakkaan tarpeita ja tehdä asiakaslähtöisiä ratkaisuja tieto- ja viestintäteknisiin tehtäviin liittyen. Hän varmistaa, että työn lopputulos vastaa työlle asetettuja vaatimuksia.</p>
     <h1 class="border-bottom border-primary border-1">Työtehtäviä, joissa tutkinnon suorittanut voi toimia</h1>
